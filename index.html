@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SultanDesync — Null Horizon &amp; Space-Sim Flight Mods</title>
+  <meta name="description" content="Official home of SultanDesync: Null Horizon (a hard-sci-fi 6DoF space combat &amp; rotating mega-habitat sim in Rust + Godot) alongside Absolute Flight, AbsoluteHOTAS, and Ready From Orbit.">
+  <meta name="theme-color" content="#070a10">
+  <link rel="canonical" href="https://sultandesync.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SultanDesync">
+  <meta property="og:title" content="SultanDesync — Null Horizon &amp; Space-Sim Flight Mods">
+  <meta property="og:description" content="Null Horizon: hard-sci-fi 6DoF space combat &amp; 20 km rotating mega-habitats built in Rust + Godot. Plus Absolute Flight, AbsoluteHOTAS, and Ready From Orbit.">
+  <meta property="og:url" content="https://sultandesync.com/">
+  <meta property="og:image" content="https://sultandesync.com/assets/img/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SultanDesync — Null Horizon &amp; Space-Sim Flight Mods">
+  <meta name="twitter:description" content="Hard-sci-fi 6DoF space combat &amp; rotating mega-habitats in Rust + Godot, plus 1:1 HOTAS flight-control mods.">
+  <meta name="twitter:image" content="https://sultandesync.com/assets/img/og-card.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="28" height="28">
+        <span>SultanDesync</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#null-horizon">Null Horizon</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#mods">Mods</a></li>
+          <li><a href="#community">Community</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://discord.gg/3yqf82rAvU" target="_blank" rel="noopener noreferrer">Join Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="null-horizon">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/nh-concept-megastructure.webp" alt="">
+      </div>
+      <div class="container hero-content">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>IN ACTIVE DEVELOPMENT // HARD SCI-FI 6DOF SPACE SIM</span>
+        </div>
+        <h1 class="hero-title">Null Horizon</h1>
+        <p class="hero-lead">
+          A hard-sci-fi 6DoF space combat &amp; orbital habitat simulation built on a pure-Rust double-precision (<code>f64</code>) flight and orbital physics core paired with Godot Forward+. Fly from physicalized delta-interceptor cockpits out to 10–20 km rotating mega-structures with dynamic shade-louvre day/night cycles.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#trailer">Watch Trailer</a>
+          <a class="btn btn-secondary" href="https://discord.gg/3yqf82rAvU" target="_blank" rel="noopener noreferrer">Join Discord</a>
+          <a class="btn btn-secondary" href="https://www.youtube.com/@SultanDesync" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-kicker">01 // Flight Model</span>
+            <h3>True 6DoF Flight</h3>
+            <p>Coupled, decoupled, and full Newtonian flight modes engineered from the ground up for 1:1 HOTAS and HOSAS rigs.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-kicker">02 // Megastructures</span>
+            <h3>Rotating Mega-Habitats</h3>
+            <p>10–20 km spin-gravity cylinders and magnetosphere rings with curved orbital horizons and shade-louvre day/night cycles.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-kicker">03 // Cockpit &amp; Ordnance</span>
+            <h3>Physicalized Cockpits</h3>
+            <p>Diegetic MFDs, metallic-hydrogen matrix thermal management, and high-closing-velocity kinetic sabot repeaters.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-kicker">04 // Tech Stack</span>
+            <h3>Rust f64 + Godot</h3>
+            <p>Engine-agnostic double-precision orbital simulation core bridged into Godot Forward+ for jitter-free multi-scale combat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="trailer">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Latest Footage</span>
+            <h2 class="section-title">Null Horizon Trailer</h2>
+          </div>
+          <a class="text-link" href="https://www.youtube.com/watch?v=L3_BvTDQ55A" target="_blank" rel="noopener noreferrer">Open on YouTube &rarr;</a>
+        </div>
+
+        <div class="trailer-shell">
+          <button
+            type="button"
+            class="yt-facade"
+            data-video-id="L3_BvTDQ55A"
+            data-title="Null Horizon Latest Trailer"
+            aria-label="Play Null Horizon Trailer on YouTube"
+          >
+            <img src="https://i.ytimg.com/vi/L3_BvTDQ55A/maxresdefault.jpg" alt="Null Horizon latest trailer thumbnail" loading="eager">
+            <span class="yt-play" aria-hidden="true">
+              <span class="yt-play-btn">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </span>
+            </span>
+            <span class="yt-badge">CLICK TO LOAD YOUTUBE PLAYER</span>
+          </button>
+          <div class="trailer-footer">
+            <p>
+              Expanding on the hard-sci-fi orbital worldbuilding first explored in <em>Ready From Orbit</em>, <strong>Null Horizon</strong> brings those rotating habitats, interceptors, and logistics loops into a dedicated original simulation.
+            </p>
+            <a class="btn btn-ghost btn-sm" href="https://www.youtube.com/@SultanDesync" target="_blank" rel="noopener noreferrer">More Dev Clips</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Visuals &amp; Scale</span>
+            <h2 class="section-title">Development Gallery</h2>
+            <p class="section-subtitle">
+              Pre-alpha in-engine captures from the Rust/Godot build alongside worldbuilding concept plates. Click any frame to inspect full size.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter gallery images">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (8)</button>
+            <button type="button" class="filter-btn" data-filter="engine" aria-pressed="false">In-Engine (4)</button>
+            <button type="button" class="filter-btn" data-filter="concept" aria-pressed="false">Concept Art (4)</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" data-category="engine" data-full="assets/img/nh-engine-cockpit.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-engine-cockpit.webp" alt="Physicalized 6DoF interceptor cockpit with triple multi-function displays looking at a rotating ring habitat" loading="lazy">
+              <span class="gallery-tag gallery-tag--engine">Pre-Alpha In-Engine</span>
+            </div>
+            <span class="gallery-caption">Physicalized 6DoF Cockpit &amp; Triple MFDs</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="engine" data-full="assets/img/nh-engine-interceptor.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-engine-interceptor.webp" alt="Delta-wing interceptor approaching a 20 km O'Neill habitat cylinder in decoupled dock-spin flight" loading="lazy">
+              <span class="gallery-tag gallery-tag--engine">Pre-Alpha In-Engine</span>
+            </div>
+            <span class="gallery-caption">Delta Interceptor Approach — 20 km O'Neill Habitat</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="engine" data-full="assets/img/nh-engine-ring-overview.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-engine-ring-overview.webp" alt="Exterior orbital overview of the Laurentia-10 spinning magnetosphere ring habitat above a planet limb" loading="lazy">
+              <span class="gallery-tag gallery-tag--engine">Pre-Alpha In-Engine</span>
+            </div>
+            <span class="gallery-caption">Laurentia-10 Magnetosphere Ring — Orbital Overview</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="engine" data-full="assets/img/nh-engine-ring-valley.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-engine-ring-valley.webp" alt="Interior view inside the spinning ring habitat showing agricultural fields, central canal, and curved valley walls" loading="lazy">
+              <span class="gallery-tag gallery-tag--engine">Pre-Alpha In-Engine</span>
+            </div>
+            <span class="gallery-caption">Inside the Spin-Gravity Ring — Curved Horizon</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="concept" data-full="assets/img/nh-concept-megastructure.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-concept-megastructure.webp" alt="Concept art of a twin-cylinder orbital megastructure with giant shade louvres and a delta interceptor in low orbit" loading="lazy">
+              <span class="gallery-tag gallery-tag--concept">Concept Art</span>
+            </div>
+            <span class="gallery-caption">Twin-Cylinder Orbital Complex &amp; Interceptor</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="concept" data-full="assets/img/nh-concept-preserve.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-concept-preserve.webp" alt="Concept art inside a boreal forest O'Neill preserve cylinder lit through angled shade louvres" loading="lazy">
+              <span class="gallery-tag gallery-tag--concept">Concept Art</span>
+            </div>
+            <span class="gallery-caption">Boreal Preserve Cylinder — Shade-Louvre Dawn</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="concept" data-full="assets/img/nh-concept-urban.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-concept-urban.webp" alt="Concept art of a curved urban habitation cylinder with rail transit and a central zero-g hub port" loading="lazy">
+              <span class="gallery-tag gallery-tag--concept">Concept Art</span>
+            </div>
+            <span class="gallery-caption">Urban Habitation Cylinder &amp; Zero-G Hub</span>
+          </button>
+
+          <button type="button" class="gallery-item" data-category="concept" data-full="assets/img/nh-concept-agri.webp">
+            <div class="gallery-thumb">
+              <img src="assets/img/nh-concept-agri.webp" alt="Concept art of an automated agricultural cylinder tended by autonomous robotics beneath overhead cable rails" loading="lazy">
+              <span class="gallery-tag gallery-tag--concept">Concept Art</span>
+            </div>
+            <span class="gallery-caption">Automated Agricultural Cylinder &amp; Robotics</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="mods">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Released Projects</span>
+            <h2 class="section-title">Flight-Control &amp; Story Mods</h2>
+            <p class="section-subtitle">
+              Before Null Horizon, I built 1:1 HOTAS conversions and hard-sci-fi narrative mods for <em>No Man's Sky</em> and <em>Starfield</em> on Nexus Mods.
+            </p>
+          </div>
+          <a class="text-link" href="https://www.nexusmods.com/profile/SultanDesync" target="_blank" rel="noopener noreferrer">Nexus Mods Profile &rarr;</a>
+        </div>
+
+        <div class="mods-grid">
+          <article class="mod-card">
+            <button
+              type="button"
+              class="yt-facade yt-facade--compact"
+              data-video-id="Bf_Ca4w4lC8"
+              data-title="Ready From Orbit — Starfield Story Mod Trailer"
+              aria-label="Play Ready From Orbit trailer on YouTube"
+            >
+              <img src="https://i.ytimg.com/vi/Bf_Ca4w4lC8/maxresdefault.jpg" alt="Ready From Orbit trailer thumbnail" loading="lazy">
+              <span class="yt-play" aria-hidden="true">
+                <span class="yt-play-btn">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <div class="mod-body">
+              <div class="mod-meta">
+                <span class="mod-game">Starfield</span>
+                <span class="mod-type">Story Mod</span>
+              </div>
+              <h3>Ready From Orbit</h3>
+              <p>
+                A lore-friendly Starfield story and quest mod—and a spiritual prequel to the orbital worldbuilding that evolved into <em>Null Horizon</em>.
+              </p>
+              <div class="mod-actions">
+                <a class="btn btn-primary btn-sm" href="https://www.nexusmods.com/starfield/mods/18985" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="btn btn-ghost btn-sm" href="https://youtu.be/Bf_Ca4w4lC8" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mod-card">
+            <button
+              type="button"
+              class="yt-facade yt-facade--compact"
+              data-video-id="rR0XxnEjC0k"
+              data-title="Absolute Flight — No Man's Sky 6DoF & HOTAS Overhaul"
+              aria-label="Play Absolute Flight showcase on YouTube"
+            >
+              <img src="https://i.ytimg.com/vi/rR0XxnEjC0k/maxresdefault.jpg" alt="Absolute Flight for No Man's Sky video thumbnail" loading="lazy">
+              <span class="yt-play" aria-hidden="true">
+                <span class="yt-play-btn">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <div class="mod-body">
+              <div class="mod-meta">
+                <span class="mod-game">No Man's Sky</span>
+                <span class="mod-type">6DoF &amp; HOTAS</span>
+              </div>
+              <h3>Absolute Flight</h3>
+              <p>
+                A total flight-mechanics conversion unlocking true 6DoF physics and direct 1:1 analog HOTAS/HOSAS control in <em>No Man's Sky</em>.
+              </p>
+              <div class="mod-actions">
+                <a class="btn btn-primary btn-sm" href="https://www.nexusmods.com/nomanssky/mods/4698" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="btn btn-ghost btn-sm" href="https://youtu.be/rR0XxnEjC0k" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mod-card">
+            <button
+              type="button"
+              class="yt-facade yt-facade--compact"
+              data-video-id="8iIQDBOYfNs"
+              data-title="AbsoluteHOTAS — Starfield 1:1 HOTAS & 6DoF Control"
+              aria-label="Play AbsoluteHOTAS showcase on YouTube"
+            >
+              <img src="https://i.ytimg.com/vi/8iIQDBOYfNs/maxresdefault.jpg" alt="AbsoluteHOTAS for Starfield video thumbnail" loading="lazy">
+              <span class="yt-play" aria-hidden="true">
+                <span class="yt-play-btn">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <div class="mod-body">
+              <div class="mod-meta">
+                <span class="mod-game">Starfield</span>
+                <span class="mod-type">HOTAS &amp; 6DoF</span>
+              </div>
+              <h3>AbsoluteHOTAS</h3>
+              <p>
+                Direct 1:1 analog HOTAS/HOSAS and precision 6DoF flight control for <em>Starfield</em>—no third-party virtual joystick layers required.
+              </p>
+              <div class="mod-actions">
+                <a class="btn btn-primary btn-sm" href="https://www.nexusmods.com/starfield/mods/18023" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="btn btn-ghost btn-sm" href="https://youtu.be/8iIQDBOYfNs" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mods-footer">
+          <a class="text-link" href="https://www.nexusmods.com/profile/SultanDesync" target="_blank" rel="noopener noreferrer">Browse all SultanDesync releases on Nexus Mods &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Follow &amp; Connect</span>
+            <h2 class="section-title">Community &amp; Channels</h2>
+            <p class="section-subtitle">
+              Follow Null Horizon progress, share HOTAS setups, or grab support for Absolute Flight, AbsoluteHOTAS, and Ready From Orbit.
+            </p>
+          </div>
+        </div>
+
+        <div class="community-grid">
+          <a class="community-card" href="https://discord.gg/3yqf82rAvU" target="_blank" rel="noopener noreferrer">
+            <div>
+              <span class="community-kicker">Chat &amp; Support</span>
+              <h3>Discord Server</h3>
+              <p>Dev updates, flight-stick tuning, mod troubleshooting, and future Null Horizon playtest announcements.</p>
+            </div>
+            <span class="community-cta">discord.gg/3yqf82rAvU &rarr;</span>
+          </a>
+
+          <a class="community-card" href="https://www.youtube.com/@SultanDesync" target="_blank" rel="noopener noreferrer">
+            <div>
+              <span class="community-kicker">Trailers &amp; Devlogs</span>
+              <h3>YouTube (@SultanDesync)</h3>
+              <p>Trailers, 6DoF flight tests, orbital habitat flythroughs, and mod showcases.</p>
+            </div>
+            <span class="community-cta">youtube.com/@SultanDesync &rarr;</span>
+          </a>
+
+          <a class="community-card" href="https://www.nexusmods.com/profile/SultanDesync" target="_blank" rel="noopener noreferrer">
+            <div>
+              <span class="community-kicker">Mod Releases</span>
+              <h3>Nexus Mods</h3>
+              <p>Downloads, changelogs, and setup guides for Absolute Flight, AbsoluteHOTAS, and Ready From Orbit.</p>
+            </div>
+            <span class="community-cta">nexusmods.com/profile/SultanDesync &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 SultanDesync &middot; sultandesync.com</span>
+      <div class="footer-links">
+        <a href="#null-horizon">Null Horizon</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#mods">Mods</a>
+        <a href="https://discord.gg/3yqf82rAvU" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://www.youtube.com/@SultanDesync" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.nexusmods.com/profile/SultanDesync" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-frame">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-bar">
+        <div class="lightbox-meta">
+          <span class="lightbox-badge" id="lightbox-badge"></span>
+          <span class="lightbox-caption" id="lightbox-caption"></span>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous image">&larr; Prev</button>
+          <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next image">Next &rarr;</button>
+          <button type="button" class="lightbox-btn" id="lightbox-close" aria-label="Close lightbox">Close &times;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
