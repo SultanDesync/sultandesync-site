@@ -36,8 +36,13 @@
       if (!videoId || facade.dataset.loaded === "1") return;
       facade.dataset.loaded = "1";
       const title = facade.dataset.title || "YouTube video player";
+      const listId = facade.dataset.listId;
+      const params = new URLSearchParams({ autoplay: "1", rel: "0" });
+      if (listId) {
+        params.set("list", listId);
+      }
       const iframe = document.createElement("iframe");
-      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`;
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?${params.toString()}`;
       iframe.title = title;
       iframe.allow =
         "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
