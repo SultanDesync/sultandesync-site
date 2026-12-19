@@ -736,11 +736,6 @@ button {
   transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
-.community-card:nth-child(4),
-.community-card:nth-child(5) {
-  grid-column: span 3;
-}
-
 .community-card:hover {
   border-color: var(--border-strong);
   background: var(--bg-card);
@@ -936,10 +931,6 @@ button {
 
   .community-card {
     grid-column: auto;
-  }
-
-  .community-card:last-child {
-    grid-column: 1 / -1;
   }
 }
 
